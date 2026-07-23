@@ -1,0 +1,26 @@
+*{
+  margin: 0%;
+  padding: 0%;
+}
+
+h1{
+  font-family: "sans-serif";
+  padding:20px;
+}
+
+input{
+  width: 100%;
+}
+
+.items-container{
+  text-align: left;
+}
+
+.container{
+  padding:5px;
+}
+
+button{
+  width: 150px;
+  height: 40px;
+}
