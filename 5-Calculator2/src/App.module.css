@@ -1,0 +1,20 @@
+.Box{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calsi{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border: 2px solid black;
+  width:450px;
+  height:650px;
+  border-radius:10px;
+  justify-items: center;
+}
+
+
+
